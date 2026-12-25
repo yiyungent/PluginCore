@@ -53,12 +53,6 @@ English | [中文](README_zh.md)
 - Frontend: Vue.js & vue-i18n & Vue Router & Vuex & Element UI
 - Frontend: babel & mockjs & sass & autoprefixer & eslint & axios & npm
 
-> Related Online Products:         
-> - [https://120365.xyz](https://120365.xyz)          
->   - Online Tools Collection   
->   - Data Analysis Visualization    
->   - Time Management    
->   - Efficiency Toolbox    
 
 ## Screenshot
 
